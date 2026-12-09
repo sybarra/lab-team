@@ -6,7 +6,7 @@
 ## Layout
 - `ROSTER.md` roles and doc owners
 - `.claude/agents/` agent definitions (dev, qa, devops)
-- `process/` workflow, environments, pipeline
+- `process/` brief, workflow, environments, pipeline
 - `strategy/` test strategy
 - `results/` `YYYY-MM-DD-<suite>.md`
 - `decisions/` `NNNN-<title>.md`
