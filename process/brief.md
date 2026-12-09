@@ -14,7 +14,7 @@ CI/CD and quality gates (GitHub Actions, then Jenkins); testing AI/LLM features;
 - Sandbox: Docker Sandboxes microVM. One stack at a time, 2-3 parallel browsers. GitHub auth is proxy-managed: never `gh auth login`, never print the token. Check with `gh api user --jq .login`.
 
 ## App facts (don't rediscover)
-- Installs, builds and runs on current Node with Postgres. No Docker files, no tests.
+- Installs, builds and runs on current Node with Postgres. No Docker files. Only three Vitest helper unit tests (not yet run); no API or UI tests.
 - `backend/.env.example` targets MySQL and has a `LOGGGIN` typo; set `DEV_DB_DIALECT=postgres`.
 - Start the app once before seeding (`sequelize.sync({ alter: true })` adds association columns), else `column "userId" of relation "Articles" does not exist`.
 - Official RealWorld Hurl tests (gothinkster/realworld specs/api/) fail on all 13 files.
@@ -25,8 +25,8 @@ CI/CD and quality gates (GitHub Actions, then Jenkins); testing AI/LLM features;
 ## First-session tasks
 1. Check environment. **Done**
 2. Set up repos. **Done**
-3. Create the team. **Done** (PRs open)
-4. Doc skeletons: headings plus a one-line purpose per section for every doc below. Fill in `process/workflow.md` properly. QA drafts `strategy/test-strategy.md` (about one page).
+3. Create the team. **Done**
+4. **Done** (PRs open). Doc skeletons: headings plus a one-line purpose per section for every doc below. Fill in `process/workflow.md` properly. QA drafts `strategy/test-strategy.md` (about one page).
 5. Issues: create labels on all three repos. QA reproduces each real defect with curl (app on Node + throwaway `postgres` container, not Compose; remove it after) and files one issue each, plus one tracking issue for spec-conformance gaps. Lead files Phase 1 and 2 issues, `steve-writes` on Docker/Compose items.
 6. Update STATUS.md, open PRs for everything, short summary (created, PR links, issues, what failed, what Steve does next). Then stop.
 
