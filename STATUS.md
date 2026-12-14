@@ -22,7 +22,7 @@ Nothing.
 Purpose: actions only Steve can take.
 
 - Review and merge the Task 4 PRs.
-- Decide: should API tests target the RealWorld spec (including its error shape and no `followersCount`) or the app's current behavior? Recommendation: the spec, with known gaps marked as expected failures.
+- Decided 2026-12-14: API tests target the RealWorld spec, with known gaps marked as expected failures. Where the spec is silent on a case, hold off and record it as a spec gap; see roadmap item 7.
 - Confirm test strategy assumptions: P1 is server errors plus auth/ownership; one browser to start.
 
 ## Next session

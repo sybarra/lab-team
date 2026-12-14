@@ -50,3 +50,4 @@ CI/CD and quality gates (GitHub Actions, then Jenkins); testing AI/LLM features;
 4. LLM feature in Conduit plus evaluation suite in CI.
 5. AWS: local emulator first, then a real account.
 6. Stretch: contract tests, k6, ZAP, MCP server, local Kubernetes.
+7. After setup is working: revisit spec gaps (cases where the RealWorld spec doesn't say what the app should do). Decide how to document them and demonstrate a solution. Until then, tests follow the spec and don't guess.
