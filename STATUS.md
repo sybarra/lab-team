@@ -23,7 +23,7 @@ Purpose: actions only Steve can take.
 
 - Review and merge the Task 4 PRs.
 - Decided 2026-12-14: API tests target the RealWorld spec, with known gaps marked as expected failures. Where the spec is silent on a case, hold off and record it as a spec gap; see roadmap item 7.
-- Confirm test strategy assumptions: P1 is server errors plus auth/ownership; one browser to start.
+- Confirmed 2026-12-14: P1 is server errors on valid requests plus auth/ownership failures; UI tests start in Chromium only.
 
 ## Next session
 Purpose: the single task to start with.
